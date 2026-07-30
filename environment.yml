@@ -1,0 +1,30 @@
+# Conda environment for the BHESS budget-constrained sizing model.
+#
+# Usage:
+#   conda env create -f environment.yml
+#   conda activate bhess
+#
+# NOTE: gurobipy requires a valid Gurobi license to solve problems of this
+# size (8,760-hour LP with a budget sweep of ~20 re-solves). A free academic
+# license is available at:
+#   https://www.gurobi.com/academia/academic-program-and-licenses/
+# Installation guide:
+#   https://support.gurobi.com/hc/en-us/articles/360044290292-How-do-I-install-Gurobi-Optimizer
+# License portal:
+#   https://portal.gurobi.com/iam/licenses
+
+name: bhess
+channels:
+  - gurobi
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - pandas>=1.5
+  - numpy>=1.23
+  - pyomo>=6.5
+  - openpyxl>=3.1
+  - jupyter>=1.0
+  - pip
+  - pip:
+      - gurobipy>=10.0

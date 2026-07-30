@@ -1,0 +1,14 @@
+# Core dependencies for Model_BHESS.py and the notebook
+pandas>=1.5
+numpy>=1.23
+pyomo>=6.5
+openpyxl>=3.1        # required to write the .xlsx result workbooks
+
+# Solver interface — requires a separate Gurobi installation + license.
+# gurobipy alone does NOT include a usable license for full-size problems;
+# obtain a free academic license from https://www.gurobi.com/academia/academic-program-and-licenses/
+# or a commercial license from https://www.gurobi.com/
+gurobipy>=10.0
+
+# Only needed to run configurable_pv_battery_hydrogen_budget_resilience.ipynb
+jupyter>=1.0
